@@ -1,6 +1,6 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "dentas", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "5178", "--directory", "F:/DentAs/site"], "port": 5178 }
+    { "name": "dentas", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "5178", "--directory", "F:/DentAs/docs"], "port": 5178 }
   ]
 }
