@@ -1,0 +1,11 @@
+# Исходники дизайна: 69 МБ бинарников, git их не диффит и не сжимает
+*.psd
+*.cdr
+
+# Локальные настройки Claude Code (могут содержать токены)
+.claude/settings.local.json
+
+# Системное
+Thumbs.db
+desktop.ini
+.DS_Store

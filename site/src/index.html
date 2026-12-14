@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t="meta.title">DentAs — клиника стоматологии в Актау | Хирургия, терапия, ортопедия</title>
+<meta name="description" data-t-content="meta.desc" content="DentAs — стоматологическая клиника в Актау. Хирургия, терапия и ортопедия. Более 15 лет практики, материалы премиум-класса.">
+<link rel="icon" href="{{ROOT}}assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ROOT}}styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-t="skip">К содержанию</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap wide hdr-in">
+    <a class="logo" href="#top" data-t-al="aria.home" aria-label="DentAs — на главную"><img src="{{ROOT}}assets/logo.svg" alt="DentAs"></a>
+
+    <nav class="nav" id="nav" data-t-al="aria.nav" aria-label="Основная навигация">
+      <a href="#about"    data-t="nav.about">О нас</a>
+      <a href="#services" data-t="nav.services">Услуги</a>
+      <a href="#reviews"  data-t="nav.reviews">Отзывы</a>
+      <a href="#faq"      data-t="nav.faq">FAQ</a>
+      <a href="#blog"     data-t="nav.blog">Блог</a>
+      <a href="#contacts" data-t="nav.contacts">Контакты</a>
+      {{LANGSWITCH}}
+    </nav>
+
+    <a class="tel" href="tel:+77018460038"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2Z"/></svg><span>+7 701 846 00 38</span></a>
+
+    <button class="burger" id="burger" type="button" data-t-al="aria.menu" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+
+  <div class="wrap wide hero-in">
+    <div class="hero-txt">
+      <h1 class="rise"><span class="thin" data-t="hero.kicker">КЛИНИКА</span><span class="fat" data-t="hero.title">СТОМАТОЛОГИИ</span></h1>
+      <p class="hero-sub rise d1" data-t="hero.sub_html">ХИРУРГИЯ <i>•</i> ТЕРАПИЯ <i>•</i> ОРТОПЕДИЯ</p>
+      <div class="hero-claim rise d2">
+        <p data-t="hero.claim1">Эстетика улыбки.</p>
+        <p><strong data-t="hero.claim2">Уверенность в себе.</strong></p>
+      </div>
+      <div class="hero-cta rise d3">
+        <a class="btn btn-w" href="#booking"  data-t="cta.book">Записаться на приём</a>
+        <a class="btn btn-c" href="#services" data-t="cta.services">Наши услуги</a>
+      </div>
+    </div>
+
+    <figure class="hero-doc">
+      <img src="{{ROOT}}assets/doctor.webp" width="661" height="742" alt="DentAs" fetchpriority="high">
+    </figure>
+  </div>
+
+  <div class="hero-band">
+    <div class="hb"><span data-t="band.1_html">СТАЖ РАБОТЫ БОЛЕЕ <b>15 ЛЕТ</b></span></div>
+    <div class="hb"><span data-t="band.2_html">МАТЕРИАЛ <b>ПРЕМИУМ</b> КАЧЕСТВА</span></div>
+  </div>
+</section>
+
+<!-- ============ О НАС ============ -->
+<section class="about" id="about">
+  <div class="about-strip">
+   <div class="wrap about-in">
+    <div class="about-txt reveal">
+      <h2 class="h-acc" data-t="about.h">О нас</h2>
+      <p data-t="about.p1">Dentas — стоматологическая клиника в Актау, где каждый пациент получает профессиональную помощь и заботу на высшем уровне.</p>
+      <p data-t="about.p2">Мы оказываем полный спектр стоматологических услуг: хирургическое лечение, терапию и ортопедию. В работе используем только материалы премиум-класса — потому что здоровье и эстетика ваших зубов не терпят компромиссов.</p>
+      <p data-t="about.p3">За более чем 15 лет практики мы помогли тысячам пациентов обрести здоровую и красивую улыбку. Наш опыт — ваша уверенность в результате.</p>
+    </div>
+    <figure class="about-img reveal fade">
+      <img src="{{ROOT}}assets/smile.webp" width="1100" height="1473" data-t-alt="about.alt" alt="Здоровая улыбка пациента клиники DentAs" loading="lazy">
+    </figure>
+   </div>
+  </div>
+</section>
+
+<!-- ============ УСЛУГИ ============ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <h2 class="h-center reveal" data-t="srv.h">Наши услуги</h2>
+    <div class="cards">
+      <article class="card reveal" data-tilt>
+        <div class="card-pic"><span class="disc"></span><img src="{{ROOT}}assets/surgery.webp" width="700" height="1112" data-t-alt="srv.1.alt" alt="Хирургическая стоматология" loading="lazy"></div>
+        <h3 data-t="srv.1.h">Хирургия</h3>
+        <p data-t="srv.1.p">Удаление зубов, лечение кисты и операции на дёснах.</p>
+        <a class="btn btn-w sm" href="#booking" data-t="cta.book">Записаться на приём</a>
+      </article>
+      <article class="card reveal d1" data-tilt>
+        <div class="card-pic"><span class="disc"></span><img src="{{ROOT}}assets/therapy.webp" width="700" height="995" data-t-alt="srv.2.alt" alt="Терапевтическая стоматология" loading="lazy"></div>
+        <h3 data-t="srv.2.h">Терапия</h3>
+        <p data-t="srv.2.p">Лечение кариеса, пульпита и восстановление зубов.</p>
+        <a class="btn btn-w sm" href="#booking" data-t="cta.book">Записаться на приём</a>
+      </article>
+      <article class="card reveal d2" data-tilt>
+        <div class="card-pic"><span class="disc"></span><img src="{{ROOT}}assets/ortho.webp" width="700" height="1122" data-t-alt="srv.3.alt" alt="Ортопедическая стоматология" loading="lazy"></div>
+        <h3 data-t="srv.3.h">Ортопедия</h3>
+        <p data-t="srv.3.p">Коронки, виниры и протезы.</p>
+        <a class="btn btn-w sm" href="#booking" data-t="cta.book">Записаться на приём</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ОТЗЫВЫ ============ -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <p class="eyebrow reveal" data-t="rev.eyebrow">Отзывы</p>
+    <h2 class="h-center dark reveal" data-t="rev.h">Что говорят наши клиенты</h2>
+  </div>
+  <div class="wrap rev-grid">
+    <figure class="rev reveal">
+      <div class="stars" data-t-al="aria.rating" aria-label="Оценка 5 из 5">★★★★★</div>
+      <blockquote data-t="rev.1">Настоящие профессионалы своего дела.</blockquote>
+      <figcaption><span class="ava">АБ</span>Аяулым Бердімұрат</figcaption>
+    </figure>
+    <figure class="rev reveal d1">
+      <div class="stars" data-t-al="aria.rating" aria-label="Оценка 5 из 5">★★★★★</div>
+      <blockquote data-t="rev.2">Поставила коронки — результат превзошёл ожидания.</blockquote>
+      <figcaption><span class="ava">ДҚ</span>Динара Қуанышева</figcaption>
+    </figure>
+    <figure class="rev reveal d2">
+      <div class="stars" data-t-al="aria.rating" aria-label="Оценка 5 из 5">★★★★★</div>
+      <blockquote data-t="rev.3">Лечил здесь пульпит. Всё сделали за один визит.</blockquote>
+      <figcaption><span class="ava">РС</span>Руслан Сапаров</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <form class="form rev-form reveal" id="rev-form" data-t-lead="wa.revlead">
+      <p class="eyebrow acc" data-t="rev.form.eyebrow">Ваш отзыв</p>
+      <h3 data-t="rev.form.h">Поделитесь впечатлением</h3>
+      <label><span data-t="form.name">Ваше имя</span>
+        <input name="name" type="text" required minlength="2" maxlength="60" autocomplete="name" data-t-ph="form.ph.name" placeholder="Аяулым">
+      </label>
+      <label><span data-t="rev.form.rating">Оценка</span>
+        <select name="rating">
+          <option>5 ★★★★★</option>
+          <option>4 ★★★★</option>
+          <option>3 ★★★</option>
+          <option>2 ★★</option>
+          <option>1 ★</option>
+        </select>
+      </label>
+      <label><span data-t="rev.form.text">Отзыв</span>
+        <textarea name="text" rows="4" required minlength="10" maxlength="1000" data-t-ph="rev.form.ph" placeholder="Расскажите, как прошёл приём"></textarea>
+      </label>
+      <button class="btn btn-c wide" type="submit" data-t="form.submit">Отправить в WhatsApp</button>
+      <p class="fine" data-t="rev.form.fine">Отзыв придёт нам в WhatsApp.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <p class="eyebrow acc reveal" data-t="faq.eyebrow">FAQ</p>
+    <h2 class="h-center reveal" data-t="faq.h">Часто задаваемые вопросы</h2>
+    <div class="faq-list reveal">
+      <details name="faq"><summary><span data-t="faq.q1">Больно ли лечить зубы?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a1"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q2">Как часто нужно посещать стоматолога?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a2"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q3">Что делать, если сильно болит зуб прямо сейчас?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a3"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q4">Сколько длится лечение кариеса?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a4"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q5">Чем отличается профессиональная чистка от домашней?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a5"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q6">Почему кровоточат дёсны?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a6"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q7">Можно ли восстановить зуб, если остался только корень?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a7"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q8">Чем отличаются виниры от коронок?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a8"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q9">Нужно ли лечить молочные зубы у детей?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a9"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q10">Как подготовиться к первому приёму?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a10"></p></div></details>
+      <details name="faq"><summary><span data-t="faq.q11">Как записаться на приём?</span><i aria-hidden="true"></i></summary><div class="ans"><p data-t="faq.a11_html"></p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ БЛОГ ============ -->
+<section class="blog" id="blog">
+  <div class="wrap">
+    <p class="eyebrow acc reveal" data-t="blog.eyebrow">Экспертные статьи</p>
+    <h2 class="h-center reveal" data-t="blog.h">Блог</h2>
+
+    <div class="posts">
+      <article class="post reveal">
+        <a class="post-pic" href="blog/implant-vs-bridge.html" tabindex="-1" aria-hidden="true"><img src="{{ROOT}}assets/ortho.webp" alt="" loading="lazy"></a>
+        <div class="post-meta"><span data-t="post.1.cat">Ортопедия</span><i>·</i><span data-t="post.1.read">7 мин чтения</span></div>
+        <h3><a href="blog/implant-vs-bridge.html" data-t="post.1.title">Импланты или мост: что выбрать при потере зуба</a></h3>
+        <p data-t="post.1.excerpt">Разбираем, когда имплант оправдан.</p>
+      </article>
+
+      <article class="post reveal d1">
+        <a class="post-pic" href="blog/early-caries.html" tabindex="-1" aria-hidden="true"><img src="{{ROOT}}assets/therapy.webp" alt="" loading="lazy"></a>
+        <div class="post-meta"><span data-t="post.2.cat">Терапия</span><i>·</i><span data-t="post.2.read">6 мин чтения</span></div>
+        <h3><a href="blog/early-caries.html" data-t="post.2.title">Кариес на стадии пятна: как поймать его вовремя</a></h3>
+        <p data-t="post.2.excerpt">Как выглядит начинающийся кариес.</p>
+      </article>
+
+      <article class="post reveal d2">
+        <a class="post-pic" href="blog/wisdom-tooth.html" tabindex="-1" aria-hidden="true"><img src="{{ROOT}}assets/surgery.webp" alt="" loading="lazy"></a>
+        <div class="post-meta"><span data-t="post.3.cat">Хирургия</span><i>·</i><span data-t="post.3.read">8 мин чтения</span></div>
+        <h3><a href="blog/wisdom-tooth.html" data-t="post.3.title">Удаление зуба мудрости: когда это действительно нужно</a></h3>
+        <p data-t="post.3.excerpt">Не каждую «восьмёрку» надо удалять.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЗАПИСЬ ============ -->
+<section class="booking" id="booking">
+  <div class="wrap booking-in">
+    <div class="reveal">
+      <p class="eyebrow" data-t="book.eyebrow">Запись</p>
+      <h2 class="h-left dark" data-t="book.h">Запишитесь на приём</h2>
+      <p class="lead" data-t="book.lead">Оставьте заявку — мы перезвоним и подберём удобное время для консультации.</p>
+      <a class="bigtel" href="tel:+77018460038">+7 701 846 00 38</a>
+    </div>
+
+    <form class="form reveal d1" id="form" data-t-lead="wa.lead">
+      <label><span data-t="form.name">Ваше имя</span>
+        <input name="name" type="text" required minlength="2" autocomplete="name" data-t-ph="form.ph.name" placeholder="Аяулым">
+      </label>
+      <label><span data-t="form.phone">Телефон</span>
+        <input name="phone" type="tel" required pattern="[0-9+()\s-]{10,20}" autocomplete="tel" placeholder="+7 701 000 00 00">
+      </label>
+      <label><span data-t="form.service">Услуга</span>
+        <select name="service">
+          <option data-t="opt.consult">Консультация</option>
+          <option data-t="srv.1.h">Хирургия</option>
+          <option data-t="srv.2.h">Терапия</option>
+          <option data-t="srv.3.h">Ортопедия</option>
+        </select>
+      </label>
+      <label><span data-t="form.note">Комментарий</span>
+        <textarea name="note" rows="3" maxlength="500" data-t-ph="form.ph.note" placeholder="Что вас беспокоит?"></textarea>
+      </label>
+      <button class="btn btn-c wide" type="submit" data-t="form.submit">Отправить в WhatsApp</button>
+      <p class="fine" data-t="form.fine">Нажимая «Отправить», вы соглашаетесь на обработку персональных данных.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ ФУТЕР ============ -->
+<footer class="ftr" id="contacts">
+  <div class="wrap ftr-in">
+    <div>
+      <img class="ftr-logo" src="{{ROOT}}assets/logo.svg" alt="DentAs">
+      <p data-t="ftr.tagline_html">Клиника стоматологии в Актау.</p>
+    </div>
+    <div>
+      <h3 data-t="ftr.contacts">Контакты</h3>
+      <p><a href="tel:+77018460038">+7 701 846 00 38</a></p>
+      <p><a href="https://wa.me/77018460038" target="_blank" rel="noopener">WhatsApp</a></p>
+      <p data-t="ftr.city">г. Актау, 6-й мкр, д. 37, офис 7</p>
+      <p data-t="ftr.entrance">Вход со стороны дороги</p>
+    </div>
+    <div>
+      <h3 data-t="ftr.hours">Режим работы</h3>
+      <p data-t="ftr.daily">Ежедневно: 10:00 – 19:00</p>
+      <p data-t="ftr.lunch">Обед: 13:00 – 14:00</p>
+    </div>
+    <div>
+      <h3 data-t="ftr.sections">Разделы</h3>
+      <p><a href="#about"    data-t="nav.about">О нас</a></p>
+      <p><a href="#services" data-t="nav.services">Услуги</a></p>
+      <p><a href="#faq"      data-t="nav.faq">FAQ</a></p>
+      <p><a href="#blog"     data-t="nav.blog">Блог</a></p>
+    </div>
+  </div>
+  <div class="wrap copy"><span data-t="ftr.copy">© 2026 DentAs. Все права защищены.</span></div>
+</footer>
+
+<div class="dock">
+  <a class="dockbtn" href="https://wa.me/77018460038" target="_blank" rel="noopener" data-t-al="aria.wa" aria-label="Написать в WhatsApp">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Z"/></svg>
+  </a>
+  <button class="dockbtn" id="toTop" type="button" data-t-al="aria.top" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 7l7 7-1.4 1.4L12 9.8l-5.6 5.6L5 14z"/></svg>
+  </button>
+</div>
+
+<script src="{{ROOT}}app.js" defer></script>
+</body>
+</html>
