@@ -1,5 +1,2 @@
 User-agent: *
-Allow: /
-Disallow: /src/
-
-Sitemap: https://dentas.kz/sitemap.xml
+Disallow: /

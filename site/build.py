@@ -26,6 +26,10 @@ SRC = os.path.join(ROOT, 'src')
 # ВАЖНО: заменить на боевой домен — из него строятся canonical и hreflang.
 SITE_URL = 'https://dentas.kz'
 
+# Превью, пока домен не согласован: страницы отдаются с noindex, чтобы незаверенный
+# дизайн не попал в поиск. Перед запуском на боевом домене — False.
+PREVIEW = True
+
 LANGS = ['ru', 'kz', 'en']
 PREFIX = {'ru': '', 'kz': 'kz/', 'en': 'en/'}      # ru — корень сайта
 HTML_LANG = {'ru': 'ru', 'kz': 'kk', 'en': 'en'}   # kk — код казахского по BCP 47
@@ -107,7 +111,8 @@ def pretty(page):
 
 def alternates(page, lang, root):
     p = pretty(page)
-    tags = ['<link rel="canonical" href="%s/%s%s">' % (SITE_URL, PREFIX[lang], p)]
+    tags = ['<meta name="robots" content="noindex">'] if PREVIEW else []
+    tags.append('<link rel="canonical" href="%s/%s%s">' % (SITE_URL, PREFIX[lang], p))
     for L in LANGS:
         tags.append('<link rel="alternate" hreflang="%s" href="%s/%s%s">'
                     % (HTML_LANG[L], SITE_URL, PREFIX[L], p))
@@ -167,12 +172,15 @@ def build():
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n%s\n</urlset>\n' % '\n'.join(blocks))
 
     io.open(os.path.join(ROOT, 'robots.txt'), 'w', encoding='utf-8', newline='\n').write(
+        'User-agent: *\nDisallow: /\n' if PREVIEW else
         'User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: %s/sitemap.xml\n' % SITE_URL)
 
     print('собрано страниц: %d' % len(written))
     for lang, page in written:
         print('  /' + PREFIX[lang] + pretty(page))
     print('sitemap.xml, robots.txt — домен %s (поменять в SITE_URL)' % SITE_URL)
+    if PREVIEW:
+        print('PREVIEW: страницы с noindex, robots.txt закрыт. Перед боевым запуском — PREVIEW = False')
 
 
 if __name__ == '__main__':
